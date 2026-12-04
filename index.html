@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadoras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Calculadoras</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Calculadora de IMC</h2>
+
+            <label for="pesoIMC">Peso (kg):</label>
+            <input type="number" id="pesoIMC" placeholder="Coloque seu peso aqui">
+
+            <label for="alturaIMC">Altura (m):</label>
+            <input type="number" id="alturaIMC" step="0.01" placeholder="Coloque sua altura em metros aqui">
+
+            <button id="btnIMC">Calcular IMC</button>
+
+            <p id="resultadoIMC"></p>
+        </section>
+
+        <section>
+            <h2>Taxa Metabólica Basal</h2>
+
+            <label for="pesoTMB">Peso (kg):</label>
+            <input type="number" id="pesoTMB" placeholder="Coloque seu peso aqui">
+
+            <label for="alturaTMB">Altura (cm):</label>
+            <input type="number" id="alturaTMB" placeholder="Coloque sua altura em centímetro aqui">
+
+            <label for="idadeTMB">Idade:</label>
+            <input type="number" id="idadeTMB" placeholder="Coloque sua idade aqui">
+
+            <label for="sexoTMB">Sexo:</label>
+            <select id="sexoTMB">
+                <option value="">Selecione</option>
+                <option value="masculino">Masculino</option>
+                <option value="feminino">Feminino</option>
+            </select>
+
+            <button id="btnTMB">Calcular TMB</button>
+
+            <p id="resultadoTMB"></p>
+        </section>
+
+        <section>
+            <h2>Calculadora de Salário Líquido</h2>
+
+            <label for="salarioBruto">Salário bruto (R$):</label>
+            <input type="number" id="salarioBruto" step="0.01" placeholder="Coloque seu salário bruto aqui">
+
+            <label for="outrosDescontos">Outros descontos (R$):</label>
+            <input type="number" id="outrosDescontos" step="0.01" value="0">
+
+            <button id="btnSalario">Calcular Salário</button>
+
+            <p id="resultadoSalario"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Projeto desenvolvido para praticar JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
